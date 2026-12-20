@@ -1,0 +1,34 @@
+{
+ "width": 21,
+ "length": 999,
+ "order": [
+  4,
+  15,
+  7,
+  16,
+  18,
+  10,
+  8,
+  11,
+  1,
+  5,
+  13,
+  9,
+  12,
+  2,
+  6,
+  14,
+  17,
+  19,
+  0,
+  3,
+  20
+ ],
+ "lost": [
+  [
+   560,
+   25
+  ]
+ ],
+ "notes": "order[c] is the rank (0-based) in which plaintext column c was sent. 'lost' = [position in the received stream, letters]: five groups (25 letters) missing from the reception after group 112."
+}
